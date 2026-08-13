@@ -1,20 +1,34 @@
 # RecycleAI
 
-**SDGs**: 4 + 11 + 13
+## Introduction
 
-**Overview**: RecycleAI is a user-friendly application that empowers individuals to make informed decisions about waste disposal. Users can simply take a photo of their waste, and RecycleAI utilizes AI algorithms to analyze the image and determine whether the waste is categorized as trash, recycling, or organic material.
+**RecycleAI** is an AI-powered waste classification application that helps users identify how different types of waste should be disposed of.
 
-**Languages+Tools**:
-- HTML+CSS+Javascript
-- Python
-- Flask
-- Vertex AI API (image recognition)
+The application allows users to submit images of waste and uses AI image recognition to classify items as trash, recyclable material, or organic waste, helping promote better recycling and waste management practices.
+<img width="449" height="254" alt="recycleai" src="https://github.com/user-attachments/assets/de039971-ee8a-4234-a670-825d18e47211" />
 
-**Preconditions**:
-- Need a Google account
-- Need a Google Cloud Project + its ID + have Vertex AI enabled
 
-**Instructions**:
-- Launch Google Cloud Editor (available on browser)
-- Go to "flsk.py", run the file
-- Open the link in the terminal and you're ready to go!
+---
+
+## Features
+
+* Integrated **Vertex AI image recognition API** to classify waste images into trash, recycling, or organic categories
+* Connected a **Python/Flask backend** with the frontend to process image uploads and API responses
+* Built a responsive web interface using **HTML, CSS, and JavaScript** for image-based waste analysis
+
+---
+
+## Tech Stack
+
+* **Frontend:** HTML, CSS, JavaScript
+* **Backend:** Python, Flask
+* **AI / API:** Google Vertex AI
+* **Database:** N/A
+* **Hosting / Deployment:** Google Cloud
+
+---
+
+## Demo
+
+* [**Devpost**](https://devpost.com/software/recycleai-sfpqdk)
+* [**OG GitHub**](https://github.com/caratooo/GenAI)
