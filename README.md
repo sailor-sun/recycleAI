@@ -5,6 +5,8 @@
 **RecycleAI** is an AI-powered waste classification application that helps users identify how different types of waste should be disposed of.
 
 The application allows users to submit images of waste and uses AI image recognition to classify items as trash, recyclable material, or organic waste, helping promote better recycling and waste management practices.
+
+
 <img width="449" height="254" alt="recycleai" src="https://github.com/user-attachments/assets/de039971-ee8a-4234-a670-825d18e47211" />
 
 
